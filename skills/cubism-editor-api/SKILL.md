@@ -1,6 +1,6 @@
 ---
 name: cubism-editor-api
-description: Automating Cubism Editor via its external API or MCP.
+description: Use when automating Cubism Editor (Live2D 建模/骨架/关键帧/参数) via its external API or MCP.
 ---
 
 # cubism-editor-api
