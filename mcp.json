@@ -1,0 +1,4 @@
+{
+  "mcpServers": {},
+  "_note": "皮套 MCP（cubism-mcp-full/krita-mcp-full）保持 codex-only，不注册 Hermes MCP；经 skill 内脚本驱动"
+}
