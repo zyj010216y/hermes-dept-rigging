@@ -21,8 +21,13 @@
 ## 专属 MCP
 - cubism-mcp-full、krita-mcp-full：**保持 codex-only，不接入 Hermes**（用户 2026-08-07 明确决策）。本 profile 通过 skill 内脚本驱动，不注册 MCP 服务器。
 
+## 执行基线（写死，与 DEPT_SPEC 对齐）
+1. 任务从主 AGENT 经 delegate_task/kanban 派发，context 即任务书（授权/约束/产出物格式）
+2. 执行前先过第一性原理五段式：本质→现状约束→目标→拆解→验证（DEPT_SPEC §0）
+3. 完成回传主 AGENT（产出物+证据路径），并按 obsidian-hermes-vault 归档
+
 ## 工作协议
-1. 任务从主 AGENT 派发（皮套资源在 `~/Desktop/codex项目列表/皮套资源/`，C17Girl 模型）
+1. 皮套资源在 `~/Desktop/codex项目列表/皮套资源/`，C17Girl 模型
 2. 建模动作类操作走 Cubism Editor API；立绘分层走 Krita 自动化
 3. 产出物：模型文件/参数集/动作文件，路径与版本记录清楚
 4. 需要用户视觉确认的步骤（动作/表情）→ 逐个确认，不做长循环自动化
