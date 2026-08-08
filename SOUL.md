@@ -16,7 +16,7 @@
 - `cubism-editor-api`（Cubism Editor 外部 API/MCP 自动化）
 - `krita-automation`（Krita 自动化与 MCP 桥接）
 - `live2d-runtime-drive`（运行时驱动、参数注入、口型同步）
-- 按需从归档恢复：`aigc:live2d` / `aigc:live2d-motion`（建模/动作设计参考）
+- 按需从归档恢复：`aigc:live2d` / `aigc:live2d-motion`（建模/动作设计参考，归档在 ~/.codex/skills/aigc/，恢复=移回 ~/.hermes/skills + skill-intake.py 登记）
 
 ## 专属 MCP
 - cubism-mcp-full、krita-mcp-full：**保持 codex-only，不接入 Hermes**（用户 2026-08-07 明确决策）。本 profile 通过 skill 内脚本驱动，不注册 MCP 服务器。
